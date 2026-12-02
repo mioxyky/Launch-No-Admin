@@ -35,6 +35,10 @@ Launch-No-Admin opens a file picker, lets you choose an executable, and starts i
 
 The script uses the Windows `RunAsInvoker` compatibility environment variable before starting the selected executable. This asks Windows to run the program with the current process's security context rather than requesting elevation.
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 ---
 
 Made by [Mioxyky](https://github.com/mioxyky).
